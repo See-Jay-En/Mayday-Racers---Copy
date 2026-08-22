@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: d9d80fc1cf07fd341b763b07ade225d0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - thisKartData: {fileID: 11400000, guid: d1840d547c8c8314f808ec0255ac7885, type: 2}
+  - kartModel: {instanceID: 0}
+  - kartNormal: {instanceID: 0}
+  - carRigidbody: {instanceID: 0}
+  - particlesLeft: {instanceID: 0}
+  - particlesRight: {instanceID: 0}
+  - boostParticles: {instanceID: 0}
+  - cam: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

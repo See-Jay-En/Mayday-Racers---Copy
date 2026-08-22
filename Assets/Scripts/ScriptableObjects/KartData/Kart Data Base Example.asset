@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98ef21f11fe62814393fed2771ff77e9, type: 3}
+  m_Name: Kart Data Base Example
+  m_EditorClassIdentifier: 
+  kartFrame: {fileID: 0}
+  wheel: {fileID: 0}
+  fuck: {fileID: 0}
